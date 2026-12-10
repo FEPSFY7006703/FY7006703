@@ -4,10 +4,32 @@
 <head>
   <meta charset="UTF-8">
   <title>ENG0018 Conference Paper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
   <style>
+    /* Same font throughout the website */
+    body, body * {
+      font-family: Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #FFFFFF;
+      margin-left: 50px;
+    }
+
+    p.ex1 {
+      margin-left: 250px;
+    }
+
+    pre {
+      font-size: 15px;
+      white-space: normal;
+    }
+
+    /* Table styling */
     table {
-      font-family: arial, sans-serif;
       border-collapse: collapse;
       width: 30%;
     }
@@ -22,12 +44,11 @@
       background-color: #dddddd;
     }
 
-    p.ex1 {
-      margin-left: 250px;
+    .mySlides {
+      display: none;
     }
 
-    .mySlides {display:none;}
-
+    /* Bar chart styling */
     .bar-chart-box {
       max-width: 800px;
       margin-top: 12px;
@@ -115,23 +136,28 @@
       margin-top: 10px;
     }
 
-    body, h1, h2, h3, h4, h5, h6, p, span, div, pre, table, th, td, button {
-      font-family: Verdana, sans-serif;
+    /* Reduce the space before the conclusion */
+    #Conclusion {
+      margin-top: 8px;
+      margin-bottom: 8px;
     }
 
-    pre {
-      font-size: 15px;
-      white-space: normal;
+    #Conclusion + p {
+      margin-top: 4px;
+    }
+
+    /* Remove unnecessary spacing around the divider before conclusion */
+    .conclusion-divider {
+      margin-top: 8px;
+      margin-bottom: 8px;
     }
   </style>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 </head>
 
-<body style="background-color:#FFFFFF;margin-left:50px;">
+<body>
 
   <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+
   <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
   <h2>Student URN: 7006703</h2>
   <hr>
@@ -142,12 +168,24 @@
   <!-- Table of contents -->
   <p class="ex1">
   <table>
-    <tr><th><h3>Table of contents</h3></th></tr>
-    <tr><td><a href="#Abstract">Abstract</a></td></tr>
-    <tr><td><a href="#Introduction">Introduction</a></td></tr>
-    <tr><td><a href="#Analysis and discussion">Analysis and discussion</a></td></tr>
-    <tr><td><a href="#Conclusion">Conclusion</a></td></tr>
-    <tr><td><a href="#References">References</a></td></tr>
+    <tr>
+      <th><h3>Table of contents</h3></th>
+    </tr>
+    <tr>
+      <td><a href="#Abstract">Abstract</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Introduction">Introduction</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Conclusion">Conclusion</a></td>
+    </tr>
+    <tr>
+      <td><a href="#References">References</a></td>
+    </tr>
   </table>
   </p>
   <hr>
@@ -157,10 +195,10 @@
   <p class="ex1">
   <pre>
 Robotic systems such as the da Vinci platform have changed minimally invasive surgery by giving surgeons tremor filtering,
-motion scaling and three-dimensional vision. Surgical Robotics is an advanced technology which allows surgeons to perform
-more complex operations with greater precision and control. Due to its potential to increase surgical accuracy and improve
-patient outcomes, it has become increasingly more common in healthcare. However, due to its high costs its effectiveness remains
-a subject of research and the potential risks and technical limitations raise questions about whether its advantages justify the
+motion scaling and three-dimensional vision. Surgical Robotics is an advanced technology which allows surgeons to perform 
+more complex operations with greater precision and control. Due to its potential to increase surgical accuracy and improve 
+patient outcomes, it has become increasingly more common in healthcare. However, due to its high costs its effectiveness remains 
+a subject of research and the potential risks and technical limitations raise questions about whether its advantages justify the 
 additional costs when compared with conventional surgical techniques. This article aims to review significant research findings
 on surgical robotics, examining its benefits and factors that influence its effectiveness in modern surgical procedures.
   </pre>
@@ -171,9 +209,9 @@ on surgical robotics, examining its benefits and factors that influence its effe
   <h3 id="Introduction">Introduction</h3>
   <p class="ex1">
   <pre id="Introduction_InText">
-For centuries, surgery has been dependent on the steadiness and judgement of the human hand. However, over the past two decades,
+For centuries, surgery has been dependent on the steadiness and judgement of the human hand. However, over the past two decades, 
 robotic systems have begun to expand on what the human hand can achieve. The da Vinci system was introduced in the late 1990s and
-brought about a three dimensional view of the operating field into clinical practice and it remains the most widely used robotic
+brought about a three dimensional view of the operating field into clinical practice and it remains the most widely used robotic 
 surgical platform. The da Vinci system got its name from Leonardo da Vinci’s study of human anatomy.
   </pre>
   </p>
@@ -185,13 +223,12 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
   <div id="Analysis_InText">
 
     <b>How surgical robots work</b><br>
-
-    Despite the name, surgical robots do not operate on their own. In the da Vinci design a surgeon is in the operating room with you seated
-    at a console. From the console, your surgeon is in full control of the camera and instruments. A vision system provides a magnified view of
+    Despite the name, surgical robots do not operate on their own. In the da Vinci design a surgeon is in the operating room with you seated 
+    at a console. From the console, your surgeon is in full control of the camera and instruments. A vision system provides a magnified view of 
     the operative site and the surgeon stays in complete control of every action. The system consists of three main components, the control center,
-    the Patient cart and the vision cart. Your surgeon sits at the control centre during the operation and a screen gives them a high-definition, 3D
-    view of the surgical site and allows them to control the robotic arms. The patient cart stays next to you during the operation, it holds the robotic
-    arms and any other necessary instruments for the procedure The vision cart contains the hardware and software necessary to operate the da Vinci
+    the Patient cart and the vision cart. Your surgeon sits at the control centre during the operation and a screen gives them a high-definition, 3D 
+    view of the surgical site and allows them to control the robotic arms. The patient cart stays next to you during the operation, it holds the robotic 
+    arms and any other necessary instruments for the procedure The vision cart contains the hardware and software necessary to operate the da Vinci 
     robot and also contains a secondary video screen so your surgery team can see what's happening during your procedure.
 
     <br><br>
@@ -203,135 +240,119 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
     <br><br>
 
     <b>Robotic versus Laparoscopic surgery</b><br>
-
     Robotic surgery offers technological advantages when compared with laparoscopic technique, which require the surgeon to manually control the instruments
     inserted through small incisions whereas robotic assisted surgery allows instruments to be controlled remotely through a dedicated console. This provides
     surgeons with enhanced precision, improved instrument control and a 3D view of the operative site. Furthermore, features such as tremor filtration can help
-    minimise any unwanted movements during complex procedures. However, despite all these advantages, robotic assisted surgery does not always produce better
+    minimise any unwanted movements during complex procedures. However, despite all these advantages, robotic assisted surgery does not always produce better 
     outcomes. An evidence review by Kim, Roh and Nam in 2018 found that robotic laparoscopic surgery does not result in statistically better treatment outcomes,
     with the exception of lower estimated blood loss. Operative time and total overall costs are significantly more favorable with conventional laparoscopic surgery
-    This highlights one of the main limitations of robotic assisted surgery, as advanced technology requires expensive equipment and specialised surgeon training.
+    This highlights one of the main limitations of robotic assisted surgery, as advanced technology requires expensive equipment and specialised surgeon training. 
     Consequently although robotic assisted surgery can offer more precision, conventional laparoscopic surgery remains an effective and a more affordable alternative.
-    This suggests the choice between robotic assisted surgery and laparoscopic surgery should depend on the complexity of the operation and the potential benefits of
+    This suggests the choice between robotic assisted surgery and laparoscopic surgery should depend on the complexity of the operation and the potential benefits of 
     using robotic assistance.
 
-  </div>
+    <br>
 
-  <br>
+    <div class="bar-chart-box" role="img" aria-label="Bar chart comparing robotic-assisted surgery and conventional laparoscopic surgery across blood loss reduction, operative time efficiency, cost-effectiveness, tactile feedback, and learning curve ease">
 
-  <!-- Bar chart -->
-  <div class="bar-chart-box" role="img"
-       aria-label="Bar chart comparing robotic-assisted surgery and conventional laparoscopic surgery">
+      <div class="bar-chart-title">Robotic-Assisted vs. Conventional Laparoscopic Surgery</div>
+      <div class="bar-chart-subtitle">Qualitative relative trade-off scale (1 = Major Disadvantage, 3 = Neutral, 5 = Major Advantage)</div>
 
-    <div class="bar-chart-title">
-      Robotic-Assisted vs. Conventional Laparoscopic Surgery
-    </div>
-
-    <div class="bar-chart-subtitle">
-      Qualitative relative trade-off scale (1 = Major Disadvantage, 3 = Neutral, 5 = Major Advantage)
-    </div>
-
-    <div class="bar-legend">
-      <span><span class="legend-swatch" style="background-color:#1b365d;"></span>Robotic-Assisted (da Vinci)</span>
-      &nbsp;&nbsp;
-      <span><span class="legend-swatch" style="background-color:#2e6f65;"></span>Conventional Laparoscopic</span>
-    </div>
-
-    <div class="bar-row">
-      <div class="bar-metric-label">Estimated Blood Loss Reduction</div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Robotic-Assisted</span>
-        <div class="bar-track"><div class="bar-fill-robotic" style="width:90%;"></div></div>
-        <span class="bar-score-text">4.5 / 5 (Lower blood loss)</span>
+      <div class="bar-legend">
+        <span><span class="legend-swatch" style="background-color:#1b365d;"></span>Robotic-Assisted (da Vinci)</span>
+        &nbsp;&nbsp;
+        <span><span class="legend-swatch" style="background-color:#2e6f65;"></span>Conventional Laparoscopic</span>
       </div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Conventional</span>
-        <div class="bar-track"><div class="bar-fill-lap" style="width:50%;"></div></div>
-        <span class="bar-score-text">2.5 / 5 (Standard control)</span>
-      </div>
-    </div>
 
-    <div class="bar-row">
-      <div class="bar-metric-label">Operative Time Efficiency</div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Robotic-Assisted</span>
-        <div class="bar-track"><div class="bar-fill-robotic" style="width:40%;"></div></div>
-        <span class="bar-score-text">2.0 / 5 (Setup &amp; docking)</span>
+      <div class="bar-row">
+        <div class="bar-metric-label">Estimated Blood Loss Reduction</div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Robotic-Assisted</span>
+          <div class="bar-track"><div class="bar-fill-robotic" style="width:90%;"></div></div>
+          <span class="bar-score-text">4.5 / 5 (Lower blood loss)</span>
+        </div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Conventional</span>
+          <div class="bar-track"><div class="bar-fill-lap" style="width:50%;"></div></div>
+          <span class="bar-score-text">2.5 / 5 (Standard control)</span>
+        </div>
       </div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Conventional</span>
-        <div class="bar-track"><div class="bar-fill-lap" style="width:80%;"></div></div>
-        <span class="bar-score-text">4.0 / 5 (More favourable)</span>
-      </div>
-    </div>
 
-    <div class="bar-row">
-      <div class="bar-metric-label">Overall Cost-Effectiveness</div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Robotic-Assisted</span>
-        <div class="bar-track"><div class="bar-fill-robotic" style="width:30%;"></div></div>
-        <span class="bar-score-text">1.5 / 5 (Higher overall cost)</span>
+      <div class="bar-row">
+        <div class="bar-metric-label">Operative Time Efficiency</div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Robotic-Assisted</span>
+          <div class="bar-track"><div class="bar-fill-robotic" style="width:40%;"></div></div>
+          <span class="bar-score-text">2.0 / 5 (Setup &amp; docking)</span>
+        </div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Conventional</span>
+          <div class="bar-track"><div class="bar-fill-lap" style="width:80%;"></div></div>
+          <span class="bar-score-text">4.0 / 5 (More favourable)</span>
+        </div>
       </div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Conventional</span>
-        <div class="bar-track"><div class="bar-fill-lap" style="width:90%;"></div></div>
-        <span class="bar-score-text">4.5 / 5 (More affordable)</span>
-      </div>
-    </div>
 
-    <div class="bar-row">
-      <div class="bar-metric-label">Tactile Feedback</div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Robotic-Assisted</span>
-        <div class="bar-track"><div class="bar-fill-robotic" style="width:30%;"></div></div>
-        <span class="bar-score-text">1.5 / 5 (Limited / absent)</span>
+      <div class="bar-row">
+        <div class="bar-metric-label">Overall Cost-Effectiveness</div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Robotic-Assisted</span>
+          <div class="bar-track"><div class="bar-fill-robotic" style="width:30%;"></div></div>
+          <span class="bar-score-text">1.5 / 5 (Higher overall cost)</span>
+        </div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Conventional</span>
+          <div class="bar-track"><div class="bar-fill-lap" style="width:90%;"></div></div>
+          <span class="bar-score-text">4.5 / 5 (More affordable)</span>
+        </div>
       </div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Conventional</span>
-        <div class="bar-track"><div class="bar-fill-lap" style="width:90%;"></div></div>
-        <span class="bar-score-text">4.5 / 5 (Direct physical feel)</span>
-      </div>
-    </div>
 
-    <div class="bar-row">
-      <div class="bar-metric-label">Learning Curve &amp; Training</div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Robotic-Assisted</span>
-        <div class="bar-track"><div class="bar-fill-robotic" style="width:40%;"></div></div>
-        <span class="bar-score-text">2.0 / 5 (Steep curve)</span>
+      <div class="bar-row">
+        <div class="bar-metric-label">Tactile Feedback</div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Robotic-Assisted</span>
+          <div class="bar-track"><div class="bar-fill-robotic" style="width:30%;"></div></div>
+          <span class="bar-score-text">1.5 / 5 (Limited / absent)</span>
+        </div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Conventional</span>
+          <div class="bar-track"><div class="bar-fill-lap" style="width:90%;"></div></div>
+          <span class="bar-score-text">4.5 / 5 (Direct physical feel)</span>
+        </div>
       </div>
-      <div class="bar-track-wrap">
-        <span class="bar-series-name">Conventional</span>
-        <div class="bar-track"><div class="bar-fill-lap" style="width:80%;"></div></div>
-        <span class="bar-score-text">4.0 / 5 (Established training)</span>
+
+      <div class="bar-row">
+        <div class="bar-metric-label">Learning Curve &amp; Training</div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Robotic-Assisted</span>
+          <div class="bar-track"><div class="bar-fill-robotic" style="width:40%;"></div></div>
+          <span class="bar-score-text">2.0 / 5 (Steep curve)</span>
+        </div>
+        <div class="bar-track-wrap">
+          <span class="bar-series-name">Conventional</span>
+          <div class="bar-track"><div class="bar-fill-lap" style="width:80%;"></div></div>
+          <span class="bar-score-text">4.0 / 5 (Established training)</span>
+        </div>
+      </div>
+
+      <div class="bar-chart-note">
+        Note: Qualitative relative summary based on Roh, Nam and Kim (2018) and Rivero-Moreno et al. (2023), not raw clinical measurements.
       </div>
     </div>
-
-    <div class="bar-chart-note">
-      Note: Qualitative relative summary based on Roh, Nam and Kim (2018) and Rivero-Moreno et al. (2023), not raw clinical measurements.
-    </div>
-  </div>
-
-  <br>
-
-  <!-- Additional analysis text -->
-  <div id="Analysis_Additional_InText">
 
     <b>Risks and limitations</b><br>
-
-    Despite the advantages of robotic assisted surgery, there are several risks and limitations resulting from its use. One of the main limitations is the lack of tactile
+    Despite the advantages of robotic assisted surgery, there are several risks and limitations  resulting from its use. One of the main limitations is the lack of tactile
     feedback, which means that surgeons can’t physically feel the tissues they are operating on through the robotic instruments. This can make it difficult to judge whether
     they are applying too much pressure, potentially increasing the risk of accidental tissue damage. Furthermore, robotic surgery relies on complex technology meaning there
     is a risk of technical malfunctions or equipment failures that can interrupt surgical procedures and require surgeons to switch to conventional techniques. Another limitation
-    is the steep learning curve associated with robotic surgery as surgeons require specialised training and experience before becoming skilled in operating the system.
-    Rivero-Moreno identified some of these challenges explaining that the inadequate touch sensation may lead to the application of excessive force while manipulating tissues
+    is the steep learning curve associated with robotic surgery as surgeons require specialised training and experience before becoming skilled in operating the system. 
+    Rivero-Moreno identified some of these challenges explaining that the inadequate touch sensation may lead to the application of excessive force while manipulating tissues 
     resulting in unintended tissue injury.
 
+    <!-- Add another subheading here if needed -->
     <br><br>
 
     <b>Future developments in surgical robotics</b><br>
-
-    The future of surgical robotics is expected to have further developments in artificial intelligence. One of the most significant areas of research is integrating AI into robotic
+    The future of surgical robotics is expected to have further developments in artificial intelligence. One of the most significant areas of research is integrating AI into robotic 
     surgical systems to help detect potential complications and provide real time guidance during operations. Furthermore, improvements in technology may allow for more precise instrument
     movements and greater levels of automation, reducing human error and improving consistency between procedures. Another area of development is where robotic systems can perform surgical
     tasks with little human input, however fully autonomous surgery remains largely exponential particularly in complex operations involving tissues. Future developments are more likely to
@@ -339,68 +360,56 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
 
   </div>
 
-  <hr>
+  <hr class="conclusion-divider">
 
   <!-- Conclusion -->
   <h3 id="Conclusion">Conclusion</h3>
-
   <p class="ex1">
-    <span id="Conclusion_InText">
-      Overall the research suggests that the value of surgical robotics can’t be judged solely based on its technological capabilities. Although systems such as the da Vinci demonstrate
-      how technology can expand the possibilities of minimally invasive surgery, their benefits must be weighed up against the financial challenges involved in their use. The evidence also
-      highlights that improved precision doesn’t automatically translate into better outcomes which raises an important question about whether the additional investment in robotic technology
-      is justified when previously established methods can achieve comparable results. Ultimately, surgical methods should be viewed as a valuable addition to modern healthcare rather than a
-      replacement for conventional techniques.
-    </span>
+  <span id="Conclusion_InText">
+Overall the research suggests that the value of surgical robotics can’t be judged solely based on its technological capabilities. Although systems such as the da Vinci demonstrate
+how technology can expand the possibilities of minimally invasive surgery, their benefits must be weighed up against the financial challenges involved in their use. The evidence also
+highlights that improved precision doesn’t automatically translate into better outcomes which raises an important question about whether the additional investment in robotic technology 
+is justified when previously established methods can achieve comparable results. Ultimately, surgical methods should be viewed as a valuable addition to modern healthcare rather than a 
+replacement for conventional techniques. 
+  </span>
   </p>
-
   <hr>
 
   <!-- References -->
   <h3 id="References">References</h3>
-
   <p class="ex1">
   <pre style="white-space: pre-wrap;">
-Cleveland Clinic (2025) <i>da Vinci robotic surgery: What it is, benefits &amp; risks</i>. Available at:
-<a href="https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery">https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery</a> (Accessed: 10 December 2026).
+Cleveland Clinic (2025) <i>da Vinci robotic surgery: What it is, benefits &amp; risks</i>. Available at: <a href="https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery">https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery</a> (Accessed: 10 December 2026).
 
-Intuitive Surgical (no date) <i>Why surgeons choose da Vinci surgery</i>. Available at:
-<a href="https://www.intuitive.com/en-us/patients/da-vinci-robotic-surgery/about-the-systems">https://www.intuitive.com/en-us/patients/da-vinci-robotic-surgery/about-the-systems</a> (Accessed: 10 December 2026).
+Intuitive Surgical (no date) <i>Why surgeons choose da Vinci surgery</i>. Available at: <a href="https://www.intuitive.com/en-us/patients/da-vinci-robotic-surgery/about-the-systems">https://www.intuitive.com/en-us/patients/da-vinci-robotic-surgery/about-the-systems</a> (Accessed: 10 December 2026).
 
-Rivero-Moreno, Y., Echevarria, S., Vidal-Valderrama, C., Pianetti, L., Cordova-Guilarte, J., Navarro-Gonzalez, J., Acevedo-Rodríguez, J., Dorado-Avila, G. and Osorio-Romero, L. (2023) ‘Robotic surgery: A comprehensive review of the literature and current trends’, <i>Cureus</i>, 15(7), article e42370. Available at:
-<a href="https://doi.org/10.7759/cureus.42370">https://doi.org/10.7759/cureus.42370</a>.
+Rivero-Moreno, Y., Echevarria, S., Vidal-Valderrama, C., Pianetti, L., Cordova-Guilarte, J., Navarro-Gonzalez, J., Acevedo-Rodríguez, J., Dorado-Avila, G. and Osorio-Romero, L. (2023) ‘Robotic surgery: A comprehensive review of the literature and current trends’, <i>Cureus</i>, 15(7), article e42370. Available at: <a href="https://doi.org/10.7759/cureus.42370">https://doi.org/10.7759/cureus.42370</a>.
 
-Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery versus conventional laparoscopic surgery in randomized controlled trials: A systematic review and meta-analysis’, <i>PLOS ONE</i>, 13(1), article e0191628. Available at:
-<a href="https://doi.org/10.1371/journal.pone.0191628">https://doi.org/10.1371/journal.pone.0191628</a>.
+Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery versus conventional laparoscopic surgery in randomized controlled trials: A systematic review and meta-analysis’, <i>PLOS ONE</i>, 13(1), article e0191628. Available at: <a href="https://doi.org/10.1371/journal.pone.0191628">https://doi.org/10.1371/journal.pone.0191628</a>.
   </pre>
   </p>
-
   <hr>
 
   <!-- Presentation video -->
   <p class="ex1">
     <video src="ENG0018 Presentation.mp4" width="800" height="450" controls></video>
   </p>
-
   <hr>
 
   <!-- Last update -->
-  <div id="last-updated" style="margin-left: 50px;">
-    Loading last update time...
-  </div>
+  <div id="last-updated" style="margin-left: 50px;">Loading last update time...</div>
 
-  <button onclick="verifyLastUpdatedTime()"
-          style="display: block; margin: 10px 0 10px 50px; padding: 8px 16px;">
+  <!-- Verify Button -->
+  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px 0 10px 50px; padding: 8px 16px;">
     Verify Last Modified Time
   </button>
 
-  <!-- Word count -->
+  <!-- Total word count -->
   <p id="totalWordCount" style="margin-left: 50px; font-weight: bold;"></p>
 
   <hr>
 
   <script>
-
     async function getLastUpdatedTime() {
       const username = 'FEPSFY7006703';
       const repo = 'FY7006703';
@@ -423,17 +432,14 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
 
         if (commits && commits.length > 0) {
           const lastCommitDate = new Date(commits[0].commit.committer.date);
-
           document.getElementById('last-updated').innerText =
             `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
         } else {
-          document.getElementById('last-updated').innerText =
-            'No commits found in the repository.';
+          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
         }
 
       } catch (error) {
         console.error('Error fetching the last updated time:', error);
-
         document.getElementById('last-updated').innerText =
           'Error fetching update time. Please check the repository details.';
       }
@@ -441,9 +447,7 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
 
     async function verifyLastUpdatedTime() {
       document.getElementById('last-updated').innerText = 'Verifying...';
-
       await getLastUpdatedTime();
-
       alert("Last modified time has been successfully verified from GitHub API.");
     }
 
@@ -453,41 +457,29 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
 
       if (!element) return 0;
 
-      const text = element.innerText.trim();
+      const words = element.textContent.trim().split(/\s+/).filter(function (w) {
+        return w.length > 0;
+      });
 
-      if (!text) return 0;
-
-      return text.split(/\s+/).filter(word => word.length > 0).length;
+      return words.length;
     }
 
-    // Add together all sections included in the word count
+    // Calculate total word count
     function displayTotalWordCount() {
-
-      const IntroductionCount =
-        displayWordCount("Introduction_InText");
-
-      const AnalysisCount =
-        displayWordCount("Analysis_InText");
-
-      const AdditionalAnalysisCount =
-        displayWordCount("Analysis_Additional_InText");
-
-      const ConclusionCount =
-        displayWordCount("Conclusion_InText");
+      const IntroductionCount = displayWordCount("Introduction_InText");
+      const AnalysisCount = displayWordCount("Analysis_InText");
+      const ConclusionCount = displayWordCount("Conclusion_InText");
 
       const totalWordCount =
-        IntroductionCount +
-        AnalysisCount +
-        AdditionalAnalysisCount +
-        ConclusionCount;
+        IntroductionCount + AnalysisCount + ConclusionCount;
 
       document.getElementById("totalWordCount").innerText =
         `Total word count: ${totalWordCount}`;
     }
 
+    // Run functions when the page loads
     getLastUpdatedTime();
     displayTotalWordCount();
-
   </script>
 
 </body>
