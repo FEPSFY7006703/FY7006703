@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
   <style>
-    /* Same font throughout the website */
+    /* Consistent font throughout the website */
     body, body * {
       font-family: Verdana, sans-serif;
     }
@@ -136,20 +136,24 @@
       margin-top: 10px;
     }
 
-    /* Reduce the space before the conclusion */
+    /* Fix spacing before the conclusion */
+    #Analysis_InText {
+      margin-bottom: 0 !important;
+      padding-bottom: 0 !important;
+    }
+
+    hr.conclusion-divider {
+      margin-top: 2px !important;
+      margin-bottom: 2px !important;
+    }
+
     #Conclusion {
-      margin-top: 8px;
-      margin-bottom: 8px;
+      margin-top: 2px !important;
+      margin-bottom: 2px !important;
     }
 
     #Conclusion + p {
-      margin-top: 4px;
-    }
-
-    /* Remove unnecessary spacing around the divider before conclusion */
-    .conclusion-divider {
-      margin-top: 8px;
-      margin-bottom: 8px;
+      margin-top: 0 !important;
     }
   </style>
 </head>
@@ -253,7 +257,8 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
 
     <br>
 
-    <div class="bar-chart-box" role="img" aria-label="Bar chart comparing robotic-assisted surgery and conventional laparoscopic surgery across blood loss reduction, operative time efficiency, cost-effectiveness, tactile feedback, and learning curve ease">
+    <!-- Bar chart -->
+    <div class="bar-chart-box" role="img" aria-label="Bar chart comparing robotic-assisted surgery and conventional laparoscopic surgery">
 
       <div class="bar-chart-title">Robotic-Assisted vs. Conventional Laparoscopic Surgery</div>
       <div class="bar-chart-subtitle">Qualitative relative trade-off scale (1 = Major Disadvantage, 3 = Neutral, 5 = Major Advantage)</div>
@@ -337,6 +342,7 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
       <div class="bar-chart-note">
         Note: Qualitative relative summary based on Roh, Nam and Kim (2018) and Rivero-Moreno et al. (2023), not raw clinical measurements.
       </div>
+
     </div>
 
     <b>Risks and limitations</b><br>
@@ -348,7 +354,6 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
     Rivero-Moreno identified some of these challenges explaining that the inadequate touch sensation may lead to the application of excessive force while manipulating tissues 
     resulting in unintended tissue injury.
 
-    <!-- Add another subheading here if needed -->
     <br><br>
 
     <b>Future developments in surgical robotics</b><br>
@@ -364,6 +369,7 @@ surgical platform. The da Vinci system got its name from Leonardo da Vinci’s s
 
   <!-- Conclusion -->
   <h3 id="Conclusion">Conclusion</h3>
+
   <p class="ex1">
   <span id="Conclusion_InText">
 Overall the research suggests that the value of surgical robotics can’t be judged solely based on its technological capabilities. Although systems such as the da Vinci demonstrate
@@ -373,10 +379,12 @@ is justified when previously established methods can achieve comparable results.
 replacement for conventional techniques. 
   </span>
   </p>
+
   <hr>
 
   <!-- References -->
   <h3 id="References">References</h3>
+
   <p class="ex1">
   <pre style="white-space: pre-wrap;">
 Cleveland Clinic (2025) <i>da Vinci robotic surgery: What it is, benefits &amp; risks</i>. Available at: <a href="https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery">https://my.clevelandclinic.org/health/treatments/16908-da-vinci-surgery</a> (Accessed: 10 December 2026).
@@ -388,12 +396,14 @@ Rivero-Moreno, Y., Echevarria, S., Vidal-Valderrama, C., Pianetti, L., Cordova-G
 Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery versus conventional laparoscopic surgery in randomized controlled trials: A systematic review and meta-analysis’, <i>PLOS ONE</i>, 13(1), article e0191628. Available at: <a href="https://doi.org/10.1371/journal.pone.0191628">https://doi.org/10.1371/journal.pone.0191628</a>.
   </pre>
   </p>
+
   <hr>
 
   <!-- Presentation video -->
   <p class="ex1">
     <video src="ENG0018 Presentation.mp4" width="800" height="450" controls></video>
   </p>
+
   <hr>
 
   <!-- Last update -->
@@ -432,14 +442,17 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
 
         if (commits && commits.length > 0) {
           const lastCommitDate = new Date(commits[0].commit.committer.date);
+
           document.getElementById('last-updated').innerText =
             `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
         } else {
-          document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+          document.getElementById('last-updated').innerText =
+            'No commits found in the repository.';
         }
 
       } catch (error) {
         console.error('Error fetching the last updated time:', error);
+
         document.getElementById('last-updated').innerText =
           'Error fetching update time. Please check the repository details.';
       }
@@ -451,23 +464,41 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
       alert("Last modified time has been successfully verified from GitHub API.");
     }
 
-    // Count words in a section
+    // Count the words in a section
     function displayWordCount(sectionId) {
       const element = document.getElementById(sectionId);
 
       if (!element) return 0;
 
-      const words = element.textContent.trim().split(/\s+/).filter(function (w) {
-        return w.length > 0;
+      const words = element.textContent.trim().split(/\s+/).filter(function(word) {
+        return word.length > 0;
       });
 
       return words.length;
     }
 
-    // Calculate total word count
+    // Calculate the total word count without counting the chart or images
     function displayTotalWordCount() {
       const IntroductionCount = displayWordCount("Introduction_InText");
-      const AnalysisCount = displayWordCount("Analysis_InText");
+
+      const analysisElement = document.getElementById("Analysis_InText");
+      let AnalysisCount = 0;
+
+      if (analysisElement) {
+        const analysisCopy = analysisElement.cloneNode(true);
+
+        // Exclude the chart and images from the word count
+        analysisCopy.querySelectorAll(".bar-chart-box, img").forEach(function(element) {
+          element.remove();
+        });
+
+        const analysisWords = analysisCopy.textContent.trim().split(/\s+/).filter(function(word) {
+          return word.length > 0;
+        });
+
+        AnalysisCount = analysisWords.length;
+      }
+
       const ConclusionCount = displayWordCount("Conclusion_InText");
 
       const totalWordCount =
