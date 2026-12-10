@@ -35,7 +35,16 @@
     .mySlides {display:none;}
   </style>
 
-  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <!-- Same font everywhere (matches the Analysis and discussion text) -->
+  <style>
+    body, h1, h2, h3, h4, h5, h6, p, span, div, pre, table, th, td, button {
+      font-family: Verdana, sans-serif;
+    }
+    pre {
+      font-size: 15px;
+      white-space: normal;
+    }
+  </style>
 </head>
 
 <body style="background-color:#FFFFFF;margin-left:50px;">
@@ -44,7 +53,7 @@
   <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
   <h2>Student URN: 7006703</h2>
   <hr>
-  <h2 style="font-family:calibri;"><b>Surgical Robotics: Precision, Promise and the Limits of the Evidence</b></h2>
+  <h2><b>Surgical Robotics: Precision, Promise and the Limits of the Evidence</b></h2>
   <hr>
 
   <!-- table of contents -->
@@ -61,6 +70,9 @@
     </tr>
     <tr>
       <td><a href="#Analysis and discussion">Analysis and discussion</a></td>
+    </tr>
+    <tr>
+      <td><a href="#Conclusion">Conclusion</a></td>
     </tr>
     <tr>
       <td><a href="#References">References</a></td>
@@ -138,18 +150,24 @@ resulting in unintended tissue injury.
   </p>
   <hr>
 
+  <!-- Conclusion -->
+  <h3 id="Conclusion">Conclusion</h3>
+  <p class="ex1">
+  <span id="Conclusion_InText">
+<!-- Type your conclusion here -->
+  </span>
+  </p>
+  <hr>
+
   <!-- References -->
   <h3 id="References">References</h3>
   <p class="ex1">
-  <pre>
-Chauhan, S., Shinde, R.K. and Jain, Y. (2023) ‘Robotic-assisted surgery and its impact on patient outcomes: a narrative
-review’, <i>Journal of Clinical and Diagnostic Research</i>, 17(10), pp. PE01–PE04. doi: <a href="https://doi.org/10.7860/JCDR/2023/66770.18564">10.7860/JCDR/2023/66770.18564</a>.
+  <pre style="white-space: pre-wrap;">
+Chauhan, S., Shinde, R.K. and Jain, Y. (2023) ‘Robotic-assisted surgery and its impact on patient outcomes: a narrative review’, <i>Journal of Clinical and Diagnostic Research</i>, 17(10), pp. PE01–PE04. doi: <a href="https://doi.org/10.7860/JCDR/2023/66770.18564">10.7860/JCDR/2023/66770.18564</a>.
 
-Giri, S. and Sarkar, D.K. (2012) ‘Current status of robotic surgery’, <i>Indian Journal of Surgery</i>, 74(3), pp. 242–247.
-doi: <a href="https://doi.org/10.1007/s12262-012-0595-4">10.1007/s12262-012-0595-4</a>.
+Giri, S. and Sarkar, D.K. (2012) ‘Current status of robotic surgery’, <i>Indian Journal of Surgery</i>, 74(3), pp. 242–247. doi: <a href="https://doi.org/10.1007/s12262-012-0595-4">10.1007/s12262-012-0595-4</a>.
 
-Mokhtari, L., Hosseinzadeh, F. and Nourazarian, A. (2024) ‘Biochemical implications of robotic surgery: a new frontier in
-the operating room’, <i>Journal of Robotic Surgery</i>, 18(1), article 91. doi: <a href="https://doi.org/10.1007/s11701-024-01861-6">10.1007/s11701-024-01861-6</a>.
+Mokhtari, L., Hosseinzadeh, F. and Nourazarian, A. (2024) ‘Biochemical implications of robotic surgery: a new frontier in the operating room’, <i>Journal of Robotic Surgery</i>, 18(1), article 91. doi: <a href="https://doi.org/10.1007/s11701-024-01861-6">10.1007/s11701-024-01861-6</a>.
   </pre>
   </p>
   <hr>
@@ -172,117 +190,6 @@ the operating room’, <i>Journal of Robotic Surgery</i>, 18(1), article 91. doi
   <p id="totalWordCount" style="margin-left: 50px; font-weight: bold;"></p>
 
   <hr>
-
-  <script type="text/javascript">
-    google.charts.load('current', { 'packages': ['corechart'] });
-    google.charts.setOnLoadCallback(drawChart);
-
-    function drawChart() {
-      // Pie chart
-      var pieData = google.visualization.arrayToDataTable([
-        ['Task', 'Hours per Day'],
-        ['Work', 8],
-        ['Sleep', 8],
-        ['Eat', 2],
-        ['Study', 4],
-        ['Exercise', 2]
-      ]);
-      var pieOptions = {
-        title: 'My Daily Activities'
-      };
-      var pieChart = new google.visualization.PieChart(document.getElementById('chart_pie'));
-      pieChart.draw(pieData, pieOptions);
-
-      // Scatter chart
-      var scatterData = new google.visualization.DataTable();
-      scatterData.addColumn('number', 'Age');
-      scatterData.addColumn('number', 'Salary');
-      scatterData.addRows([
-        [25, 40000],
-        [30, 50000],
-        [35, 60000],
-        [40, 75000],
-        [45, 80000],
-        [50, 90000]
-      ]);
-      var scatterOptions = {
-        title: 'Age vs. Salary',
-        hAxis: { title: 'Age' },
-        vAxis: { title: 'Salary' }
-      };
-      var scatterChart = new google.visualization.ScatterChart(document.getElementById('chart_scatter'));
-      scatterChart.draw(scatterData, scatterOptions);
-
-      // Bar chart (2023 populations)
-      var barData = new google.visualization.DataTable();
-      barData.addColumn('string', 'City');
-      barData.addColumn('number', 'Population');
-      barData.addRows([
-        ['London', 9648000],
-        ['Birmingham', 1153900],
-        ['Edinburgh', 554000]
-      ]);
-      var barOptions = {
-        title: 'City Populations in 2023 (Bar Chart)',
-        hAxis: { title: 'Population' },
-        vAxis: { title: 'City' },
-        colors: ['#3366cc'],
-        legend: 'none'
-      };
-      var barChart = new google.visualization.BarChart(document.getElementById('chart_bar'));
-      barChart.draw(barData, barOptions);
-
-      // Line chart (population trends)
-      var lineData = new google.visualization.DataTable();
-      lineData.addColumn('number', 'Year');
-      lineData.addColumn('number', 'London');
-      lineData.addColumn('number', 'Birmingham');
-      lineData.addColumn('number', 'Edinburgh');
-      lineData.addRows([
-        [2013, 8414000, 1092200, 495000],
-        [2015, 8661000, 1113000, 507000],
-        [2017, 8916000, 1137100, 519000],
-        [2019, 9177000, 1141800, 531000],
-        [2021, 9426000, 1142500, 543000],
-        [2023, 9648000, 1153900, 554000]
-      ]);
-      var lineOptions = {
-        title: 'City Population Trends (2013-2023)',
-        hAxis: { title: 'Year' },
-        vAxis: { title: 'Population' },
-        colors: ['#3366cc', '#dc3912', '#ff9900'],
-        curveType: 'function',
-        legend: { position: 'bottom' }
-      };
-      var lineChart = new google.visualization.LineChart(document.getElementById('chart_line'));
-      lineChart.draw(lineData, lineOptions);
-
-      // Column chart (monthly sales)
-      var colData = google.visualization.arrayToDataTable([
-        ['Month', 'Sales (in GBP)', { role: 'style' }],
-        ['January',   25000, 'color: #3366cc'],
-        ['February',  28000, 'color: #dc3912'],
-        ['March',     32000, 'color: #ff9900'],
-        ['April',     27000, 'color: #109618'],
-        ['May',       31000, 'color: #990099'],
-        ['June',      34000, 'color: #0099c6'],
-        ['July',      38000, 'color: #dd4477'],
-        ['August',    36000, 'color: #66aa00'],
-        ['September', 31000, 'color: #b82e2e'],
-        ['October',   29000, 'color: #316395'],
-        ['November',  27000, 'color: #994499'],
-        ['December',  32000, 'color: #22aa99']
-      ]);
-      var colOptions = {
-        title: 'Monthly Sales in 2023',
-        hAxis: { title: 'Month' },
-        vAxis: { title: 'Sales (in GBP)' },
-        legend: 'none'
-      };
-      var colChart = new google.visualization.ColumnChart(document.getElementById('chart_column'));
-      colChart.draw(colData, colOptions);
-    }
-  </script>
 
   <script>
     async function getLastUpdatedTime() {
@@ -322,25 +229,26 @@ the operating room’, <i>Journal of Robotic Surgery</i>, 18(1), article 91. doi
       alert("Last modified time has been successfully verified from GitHub API.");
     }
 
+    // Counts the words in one section (returns 0 if the section is empty or missing)
     function displayWordCount(sectionId) {
       const element = document.getElementById(sectionId);
       if (!element) return 0;
-      const text = element.textContent;
-      const wordArray = text.trim().split(/\s+/);
-      return wordArray.length > 0 && wordArray[0] !== "" ? wordArray.length : 0;
+      const words = element.textContent.trim().split(/\s+/).filter(function (w) { return w.length > 0; });
+      return words.length;
     }
 
+    // Adds up the sections after the Abstract and before the References
     function displayTotalWordCount() {
       const IntroductionCount = displayWordCount("Introduction_InText");
       const AnalysisCount = displayWordCount("Analysis_InText");
-      const totalWordCount = IntroductionCount + AnalysisCount;
+      const ConclusionCount = displayWordCount("Conclusion_InText");
+      const totalWordCount = IntroductionCount + AnalysisCount + ConclusionCount;
       document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
     }
 
-    window.addEventListener('load', function () {
-      getLastUpdatedTime();
-      displayTotalWordCount();
-    });
+    // The page above has already been read by this point, so run straight away
+    getLastUpdatedTime();
+    displayTotalWordCount();
   </script>
 </body>
 </html>
