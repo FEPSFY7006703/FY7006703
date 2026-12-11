@@ -159,6 +159,57 @@
     #Conclusion + p {
       margin-top: 0 !important;
     }
+
+    /* Navy theme */
+    h1, h2, h3 {
+      color: #1b365d;
+    }
+
+    th {
+      background-color: #1b365d;
+      color: #ffffff;
+    }
+
+    th h3 {
+      color: #ffffff;
+    }
+
+    hr {
+      border: 0;
+      border-top: 2px solid #1b365d;
+    }
+
+    a {
+      color: #1b365d;
+    }
+
+    #Analysis_InText > b {
+      color: #1b365d;
+    }
+
+    .bar-chart-box {
+      border: 1px solid #1b365d;
+    }
+
+    .bar-chart-title {
+      color: #1b365d;
+    }
+
+    button {
+      background-color: #1b365d;
+      color: #ffffff;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Figure caption */
+    .figure-caption {
+      max-width: 800px;
+      margin-top: 6px;
+      font-size: 13px;
+      font-style: italic;
+      color: #1b365d;
+    }
   </style>
 </head>
 
@@ -244,6 +295,7 @@ surgical platform (Intuitive Surgical, no date). The da Vinci system got its nam
     <img src="Advanced-Surgical-Robotics_Mobile.webp"
          alt="Robotic surgical arms in an operating room"
          style="max-width: 800px; width: 100%; height: auto;">
+    <div class="figure-caption">Figure 1: Surgical robotics</div>
 
     <br><br>
 
@@ -492,7 +544,7 @@ Roh, H.F., Nam, S.H. and Kim, J.M. (2018) ‘Robot-assisted laparoscopic surgery
         const analysisCopy = analysisElement.cloneNode(true);
 
         // Exclude the chart and images from the word count
-        analysisCopy.querySelectorAll(".bar-chart-box, img").forEach(function(element) {
+        analysisCopy.querySelectorAll(".bar-chart-box, img, .figure-caption").forEach(function(element) {
           element.remove();
         });
 
